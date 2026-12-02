@@ -16,6 +16,3 @@ export type Night = {
   counts: Record<RunStatus, number>;
   badLines: number;
 };
-
-// Returns null when the night has no file in runsDir.
-export declare function readNight(runsDir: string, night: string): Night | null;
