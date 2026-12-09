@@ -55,6 +55,7 @@ export function readNight(runsDir: string, night: string): Night | null {
       owner: lines.findLast((l) => l.owner !== null)?.owner ?? null,
       runs: lines.length,
       retries: lines.filter((l) => l.status === 'retry').length,
+      fails: lines.filter((l) => l.status === 'fail').length,
       lastStatus: lines[lines.length - 1].status,
       lastError: lines.findLast((l) => l.error !== null)?.error ?? null,
       firstAt: inTime[0].at,
